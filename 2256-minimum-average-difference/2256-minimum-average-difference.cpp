@@ -3,9 +3,7 @@ public:
     int minimumAverageDifference(vector<int>& nums) {
 
         int n = nums.size();
-
-        // Calculate total sum
-        long long total = 0;
+        long long total = 0;  // Calculate total sum
 
         for(int i = 0; i < n; i++) {
             total += nums[i];
@@ -17,23 +15,17 @@ public:
 
         for(int i = 0; i < n; i++) {
 
-            // Update left sum
-            leftSum += nums[i];
-
-            // Calculate right sum
-            long long rightSum = total - leftSum;
-
-            // Calculate left and right averages
-            long long leftAvg = leftSum / (i + 1);
+            leftSum += nums[i];  // Update left sum
+            long long rightSum = total - leftSum; // Calculate right sum
+            long long leftAvg = leftSum / (i + 1); // Calculate left and right averages
 
             long long rightAvg = 0;
 
             if(i != n - 1) {
                 rightAvg = rightSum / (n - i - 1);
             }
-
-            // Calculate absolute average difference
-            long long diff = abs(leftAvg - rightAvg);
+            
+            long long diff = abs(leftAvg - rightAvg); // Calculate absolute average difference
 
             // Update minimum difference
             if(diff < mini) {
