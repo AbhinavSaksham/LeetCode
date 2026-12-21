@@ -18,11 +18,8 @@ public:
 
         while (curr != NULL) {
 
-           
-            ListNode* nextNode = curr->next;
-
-            // Find the correct insertion position
-            ListNode* prev = dummy;
+            ListNode* nextNode = curr->next;  // Save the next node before changing links
+            ListNode* prev = dummy; // Find the correct insertion position
 
             while (prev->next != NULL &&
                    prev->next->val <= curr->val) {
@@ -30,14 +27,11 @@ public:
                 prev = prev->next;
             }
 
-            // Insert current node into the sorted list
-            curr->next = prev->next;
+            curr->next = prev->next;  // Insert current node into the sorted list
             prev->next = curr;
-
-            // Move to the next original node
-            curr = nextNode;
+            
+            curr = nextNode;  // Move to the next original node
         }
-
         return dummy->next;
     }
 };
