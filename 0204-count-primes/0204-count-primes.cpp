@@ -13,13 +13,13 @@ public:
                 }
             }
         }
-        int count = 0;
+        int ans = 0;
 
         for (int i = 2; i < n; i++) { // Count remaining prime numbers
             if (prime[i]) {
-                count++;
+                ans++;
             }
         }
-        return count;
+        return ans;
     }
 };
