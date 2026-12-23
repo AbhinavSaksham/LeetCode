@@ -8,7 +8,8 @@ public:
         long long sign = 1;
 
         for(int i = 0; i < s.size(); i++) {
-
+            
+            // Build the number
             if(isdigit(s[i])) {
                 num = num * 10 + (s[i] - '0');
             }
