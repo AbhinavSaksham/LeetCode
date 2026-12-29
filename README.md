@@ -237,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/AbhinavSaksham/LeetCode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/AbhinavSaksham/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AbhinavSaksham/LeetCode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AbhinavSaksham/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3637-trionic-array-i](https://github.com/AbhinavSaksham/LeetCode/tree/master/3637-trionic-array-i) |
 | [3693-climbing-stairs-ii](https://github.com/AbhinavSaksham/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AbhinavSaksham/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/AbhinavSaksham/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/AbhinavSaksham/LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AbhinavSaksham/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AbhinavSaksham/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Simulation
 |  |
 | ------- |
@@ -577,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/AbhinavSaksham/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AbhinavSaksham/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AbhinavSaksham/LeetCode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AbhinavSaksham/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/AbhinavSaksham/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AbhinavSaksham/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Design
@@ -738,6 +741,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0847-shortest-path-visiting-all-nodes](https://github.com/AbhinavSaksham/LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/AbhinavSaksham/LeetCode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/AbhinavSaksham/LeetCode/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AbhinavSaksham/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/AbhinavSaksham/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Union-Find
 |  |
@@ -757,6 +761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/AbhinavSaksham/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AbhinavSaksham/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/AbhinavSaksham/LeetCode/tree/master/0802-find-eventual-safe-states) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AbhinavSaksham/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Data Stream
 |  |
 | ------- |
@@ -826,6 +831,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/AbhinavSaksham/LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AbhinavSaksham/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Number Theory
 |  |
 | ------- |
