@@ -3,7 +3,6 @@ public:
     vector<int> majorityElement(vector<int>& nums) {
 
         int n = nums.size();
-
         int cand1 = 0, cand2 = 0;
         int cnt1 = 0, cnt2 = 0;
 
